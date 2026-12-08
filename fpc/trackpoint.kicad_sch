@@ -1,0 +1,846 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cb7d16bd-3aed-44e7-bb6b-bebe27b23536")
+	(paper "A4")
+	(title_block
+		(title "UHK Trackpoint FPC")
+		(rev "2.2.0")
+		(company "Ultimate Gadget Laboratories Kft.")
+	)
+	(lib_symbols
+		(symbol "UGL:CONN_5"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "P"
+				(at -1.27 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CONN_5"
+				(at 1.27 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CONN_5_0_1"
+				(rectangle
+					(start -2.54 6.35)
+					(end 2.54 -6.35)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CONN_5_1_1"
+				(pin passive inverted
+					(at -10.16 5.08 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -10.16 2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -10.16 0 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -10.16 -2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -10.16 -5.08 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "UGL:CONN_8"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "P"
+				(at -1.27 0 90)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "CONN_8"
+				(at 1.27 0 90)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" "Symbole general de connecteur"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "CONN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CONN_8_0_1"
+				(rectangle
+					(start -2.54 10.16)
+					(end 2.54 -10.16)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CONN_8_1_1"
+				(pin passive inverted
+					(at -8.89 8.89 0)
+					(length 6.35)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 6.35 0)
+					(length 6.35)
+					(name "P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 3.81 0)
+					(length 6.35)
+					(name "P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 1.27 0)
+					(length 6.35)
+					(name "P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 -1.27 0)
+					(length 6.35)
+					(name "P5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 -3.81 0)
+					(length 6.35)
+					(name "P6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 -6.35 0)
+					(length 6.35)
+					(name "P7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -8.89 -8.89 0)
+					(length 6.35)
+					(name "P8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(label "CLK"
+		(at 151.13 82.55 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "24935794-33f0-425c-8cb5-36c82d4583ca")
+	)
+	(label "VCC"
+		(at 106.68 93.98 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "28fdd13c-ccd7-40a4-bc63-eebd27d7b1fa")
+	)
+	(label "RESET"
+		(at 106.68 88.9 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f46e56f-cc7a-4ee2-b324-e44a2d20b8ca")
+	)
+	(label "RBTN"
+		(at 106.68 81.28 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e2ad4e8-24fb-4a1e-bbb6-944a6e537bfd")
+	)
+	(label "MBTN"
+		(at 129.54 78.74 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "698369d7-7e06-4443-aad5-42733695e45e")
+	)
+	(label "GND"
+		(at 106.68 91.44 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6cf68e44-573d-4879-9c07-c82ba898b4c7")
+	)
+	(label "RESET"
+		(at 151.13 85.09 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "725c6fea-741a-4336-801e-1339ad2e3ffe")
+	)
+	(label "DATA"
+		(at 106.68 83.82 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "74f8c538-25a1-412f-ac9b-487a8541a929")
+	)
+	(label "GND"
+		(at 129.54 91.44 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "772d6883-6f12-43b1-a6b1-19effbb439c5")
+	)
+	(label "VCC"
+		(at 129.54 93.98 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "820ac382-420a-4248-afb6-22919fee353d")
+	)
+	(label "CLK"
+		(at 106.68 86.36 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f2d861d-182b-470a-916d-9cb40ed0493a")
+	)
+	(label "RESET"
+		(at 129.54 88.9 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "9fdd1296-892c-4819-a2c7-314ac6850f81")
+	)
+	(label "VCC"
+		(at 151.13 90.17 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "a95fa875-de87-4df3-b931-699dfe89a868")
+	)
+	(label "MBTN"
+		(at 106.68 78.74 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "b33bd048-8b26-4c77-bae7-2d6df6e016ae")
+	)
+	(label "CLK"
+		(at 129.54 86.36 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "be83a15a-1235-4aa9-841f-70823cc0a676")
+	)
+	(label "LBTN"
+		(at 106.68 76.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "de726135-b412-4df7-8215-5cf1763d593a")
+	)
+	(label "LBTN"
+		(at 129.54 76.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e109c678-afa2-4883-97d9-c75e3d4f0f7a")
+	)
+	(label "DATA"
+		(at 151.13 80.01 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e31b35b4-ded5-47c3-a897-ac732437d8c9")
+	)
+	(label "RBTN"
+		(at 129.54 81.28 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e76a0357-650e-470a-bd6b-7041243c671a")
+	)
+	(label "DATA"
+		(at 129.54 83.82 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "efe8fbc8-4bc6-429b-b166-056c3811198c")
+	)
+	(label "GND"
+		(at 151.13 87.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "f550aa27-2a53-4fbf-9795-83ce70d2525f")
+	)
+	(symbol
+		(lib_id "UGL:CONN_5")
+		(at 161.29 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005f652a5e")
+		(property "Reference" "P2"
+			(at 164.5412 83.6422 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CONN_5"
+			(at 164.5412 85.9536 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "UGL:Trackpoint_FPC_5x0.5_pads"
+			(at 161.29 85.09 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 85.09 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 161.29 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f72bd9d-9bd8-4aac-a175-444be0f53784")
+		)
+		(pin "2"
+			(uuid "d818cd03-53c7-4512-a1f6-59a50bcd7420")
+		)
+		(pin "3"
+			(uuid "7193a307-fc12-4390-a463-f545a598bc8f")
+		)
+		(pin "4"
+			(uuid "b47f2db0-c8c1-4aaa-8172-098311836ee0")
+		)
+		(pin "5"
+			(uuid "b2d8c4c1-27a2-4ebd-a5f1-15ef7658e944")
+		)
+		(instances
+			(project "trackpoint"
+				(path "/cb7d16bd-3aed-44e7-bb6b-bebe27b23536"
+					(reference "P2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "UGL:CONN_8")
+		(at 138.43 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005f653852")
+		(property "Reference" "P1"
+			(at 135.0518 100.2538 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "CONN_8"
+			(at 135.0518 97.5614 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "UGL:Trackpoint_FPC_8x1_pads"
+			(at 138.43 85.09 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 85.09 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72ecdf1d-6a2e-4a73-a842-0b072eddf3e7")
+		)
+		(pin "2"
+			(uuid "ee35d5e8-00c8-48a6-9058-586a3695e370")
+		)
+		(pin "3"
+			(uuid "4a030ab6-f0d4-4148-863f-5ab31e4520ab")
+		)
+		(pin "4"
+			(uuid "7ab579b5-bcc9-4158-9d7a-22e9bb4ac152")
+		)
+		(pin "5"
+			(uuid "b2fb6e0e-4484-4ebd-a35a-19a3151cc79f")
+		)
+		(pin "6"
+			(uuid "36b69649-84f2-44d0-b5d2-ef74fa2fab85")
+		)
+		(pin "7"
+			(uuid "6743b6ac-2040-42aa-8c3a-a6e36d9b7f9a")
+		)
+		(pin "8"
+			(uuid "b10ead1b-c011-42b2-b61a-16c92ebe5fda")
+		)
+		(instances
+			(project "trackpoint"
+				(path "/cb7d16bd-3aed-44e7-bb6b-bebe27b23536"
+					(reference "P1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "UGL:CONN_8")
+		(at 115.57 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005f65eb1f")
+		(property "Reference" "P3"
+			(at 112.1918 100.2538 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "CONN_8"
+			(at 112.1918 97.5614 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "UGL:Trackpoint_FPC_8x1_pads"
+			(at 115.57 85.09 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 85.09 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7450c9c6-4b81-4679-8934-e67f284e19c4")
+		)
+		(pin "2"
+			(uuid "1047dec8-e4ce-4cd8-aedf-c44d284bb07c")
+		)
+		(pin "3"
+			(uuid "7e0c3a71-fc48-41e4-893b-9dbeb2bccb01")
+		)
+		(pin "4"
+			(uuid "94613320-3759-4338-9455-a6819b99d52e")
+		)
+		(pin "5"
+			(uuid "714c1352-8bc2-46aa-a36e-3e1de314632e")
+		)
+		(pin "6"
+			(uuid "1a0df1dd-911b-490b-809a-7d20f5a4345a")
+		)
+		(pin "7"
+			(uuid "b9d16aca-9c6c-4263-97db-d3ec4c3435bb")
+		)
+		(pin "8"
+			(uuid "61a555dc-56e9-48d8-a9a3-1c5b76b7ca91")
+		)
+		(instances
+			(project "trackpoint"
+				(path "/cb7d16bd-3aed-44e7-bb6b-bebe27b23536"
+					(reference "P3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
